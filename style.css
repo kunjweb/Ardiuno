@@ -1,0 +1,75 @@
+:root {
+        --primary: #00979D;
+            --accent: #006468;
+                --bg: #0f172a;
+                    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+        margin: 0;
+            background: radial-gradient(circle at top right, #1e293b, #0f172a);
+                color: white;
+                    font-family: 'Segoe UI', Roboto, sans-serif;
+                        height: 100vh;
+                            display: flex;
+                                justify-content: center;
+                                    align-items: center;
+}
+
+.glass-container {
+        width: 95vw;
+            height: 90vh;
+                background: var(--glass);
+                    backdrop-filter: blur(15px);
+                        border: 1px solid rgba(255, 255, 255, 0.1);
+                            border-radius: 24px;
+                                display: flex;
+                                    overflow: hidden;
+                                        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.sidebar {
+        width: 280px;
+            background: rgba(0, 0, 0, 0.2);
+                padding: 30px;
+                    border-right: 1px solid rgba(255, 255, 255, 0.1);
+                        overflow-y: auto;
+}
+
+.logo { font-size: 24px; font-weight: bold; color: var(--primary); margin-bottom: 40px; }
+.logo span { color: white; margin-left: 5px; }
+
+nav h3 { font-size: 12px; text-transform: uppercase; color: #64748b; margin: 20px 0 10px; }
+nav ul { list-style: none; padding: 0; }
+nav li { 
+        padding: 12px; 
+            border-radius: 8px; 
+                cursor: pointer; 
+                    transition: 0.3s; 
+                        font-size: 14px; 
+                            margin-bottom: 5px;
+}
+nav li:hover { background: var(--primary); }
+
+.content-area { flex: 1; padding: 50px; overflow-y: auto; }
+#searchBar {
+        width: 100%;
+            background: var(--glass);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                    padding: 15px 25px;
+                        border-radius: 12px;
+                            color: white;
+                                font-size: 16px;
+                                    margin-bottom: 40px;
+}
+
+.hero h1 { font-size: 48px; background: linear-gradient(to right, #00979D, #5eead4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.card { background: rgba(0,0,0,0.3); padding: 30px; border-radius: 20px; line-height: 1.6; }
+pre { background: #000; padding: 20px; border-radius: 10px; color: #5eead4; overflow-x: auto; border-left: 4px solid var(--primary); }
+
+}
+}
+}
+}
+}
+}
